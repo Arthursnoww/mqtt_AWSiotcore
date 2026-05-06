@@ -1,0 +1,32 @@
+# Build
+build/
+*.o
+*.elf
+*.bin
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
+
+# Certificados e chaves 
+*.pem
+*.crt
+*.key
+
+# Arquivos formatados (opcional)
+*_formatted.txt
+
+# VS Code (opcional)
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
